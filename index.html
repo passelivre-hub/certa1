@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel Estatístico CERTA - FCEE</title>
+  <link rel="stylesheet" href="styles/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-logos">
+      <img src="govsc.svg" alt="Logo Governo de SC" class="logo-img" />
+      <img src="fcee.svg" alt="Logo FCEE" class="logo-img" />
+    </div>
+
+    <div class="hero-title" id="hero-title">
+      <p class="hero-kicker">CERTA - FCEE</p>
+      <h1>Painel Estatístico CERTA - FCEE</h1>
+      <p class="hero-sub">Centro de Referência de Tecnologia Assistiva</p>
+    </div>
+
+    <div class="hero-actions">
+      <a class="button-link ghost" href="admin.html" aria-label="Painel Administrativo">
+        <span class="icon">⚙</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="layout-vertical">
+    <section class="top-panel">
+      <div class="charts-grid two">
+        <div class="chart-card">
+          <div class="card-title">Número de Capacitações e Recursos por Tipo</div>
+          <canvas id="tipoChart" height="180"></canvas>
+          <div class="chart-legend muted" id="tipoLegend"></div>
+        </div>
+
+        <div class="chart-card">
+          <div class="card-title">Capacitações e Recursos por Região</div>
+          <canvas id="regiaoChart" height="180"></canvas>
+          <div class="chart-legend muted" id="regiaoLegend"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="map-panel">
+      <div class="panel-heading">
+        <div>
+          <h2>Mapa de Santa Catarina</h2>
+          <p class="muted">Municípios com assessoria em <strong>vermelho</strong>; sem registros em <strong>cinza</strong>.</p>
+        </div>
+        <div id="map-tooltip" class="map-tooltip">Passe o mouse para ver o município<br />e clique para abrir detalhes.</div>
+      </div>
+      <div id="map"></div>
+      <div id="map-status" class="map-status"></div>
+    </section>
+  </main>
+
+  <script src="scripts/shared-data.js"></script>
+  <script src="scripts/main.js"></script>
+</body>
+</html>

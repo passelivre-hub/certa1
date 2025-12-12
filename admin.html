@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel Administrativo - CERTA/FCEE</title>
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body class="admin-page">
+  <header class="hero">
+    <div class="hero-logos">
+      <img src="govsc.svg" alt="Logo Governo de SC" class="logo-img" />
+      <img src="fcee.svg" alt="Logo FCEE" class="logo-img" />
+    </div>
+    <div class="hero-title">
+      <p class="hero-kicker">CERTA - FCEE</p>
+      <h1>Administração</h1>
+      <p class="hero-sub">Cadastrar instituições e registrar quantidades</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button-link" href="index.html">Voltar ao Painel</a>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <section class="panel-heading">
+      <div>
+        <h2>Atualizar indicadores por município</h2>
+        <p class="muted">Os dados ficam salvos no navegador (localStorage). Use “Restaurar padrão” para recomeçar.</p>
+      </div>
+      <div class="action-row">
+        <button id="reset-data-btn" class="secondary">Restaurar padrão</button>
+        <button id="save-data-btn">Salvar alterações</button>
+      </div>
+    </section>
+
+    <div class="card">
+      <h3>Adicionar município / instituição</h3>
+      <div class="form-grid" style="margin-top: 0.5rem;">
+        <div>
+          <label>Município</label>
+          <select id="municipio-select"></select>
+          <div class="muted" style="margin-top: 0.35rem; font-size: 0.85rem;">
+            Não achou? Selecione “Outro...” e digite no campo abaixo.
+          </div>
+        </div>
+        <div>
+          <label>Outro município</label>
+          <input id="municipio-outro" type="text" placeholder="Digite o nome do município" />
+        </div>
+        <div>
+          <label>Região</label>
+          <select id="regiao-select"></select>
+        </div>
+        <div>
+          <label>Nome da Instituição</label>
+          <input id="inst-input" type="text" placeholder="Ex.: Escola / Centro / Associação" />
+        </div>
+        <div>
+          <label>Qt de Serviços</label>
+          <input id="qt-servicos" type="number" min="0" value="0" />
+        </div>
+        <div>
+          <label>Qt de Recurso de TA</label>
+          <input id="qt-ta" type="number" min="0" value="0" />
+        </div>
+        <div>
+          <label>Qt de Open Day</label>
+          <input id="qt-open" type="number" min="0" value="0" />
+        </div>
+      </div>
+      <div class="action-row" style="margin-top: 0.75rem;">
+        <button id="add-row-btn">Adicionar</button>
+        <span id="admin-feedback" class="muted"></span>
+      </div>
+    </div>
+
+    <div class="table-wrapper">
+      <table id="inst-table"></table>
+    </div>
+  </main>
+
+  <script src="scripts/shared-data.js"></script>
+  <script src="scripts/admin.js"></script>
+</body>
+</html>

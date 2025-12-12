@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="120" viewBox="0 0 220 120">
+  <rect width="220" height="120" rx="16" fill="#ffffff"/>
+  <rect x="14" y="14" width="192" height="92" rx="12" fill="#bf1e2e" opacity="0.08"/>
+  <text x="110" y="62" text-anchor="middle" font-family="Inter, Arial" font-size="18" fill="#111827">FCEE</text>
+</svg>
